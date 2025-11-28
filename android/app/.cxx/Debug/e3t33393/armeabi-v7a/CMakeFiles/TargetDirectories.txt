@@ -1,0 +1,2 @@
+/Users/sandeepsingh/Development/Flutter/stonex-customer/android/app/.cxx/Debug/e3t33393/armeabi-v7a/CMakeFiles/edit_cache.dir
+/Users/sandeepsingh/Development/Flutter/stonex-customer/android/app/.cxx/Debug/e3t33393/armeabi-v7a/CMakeFiles/rebuild_cache.dir

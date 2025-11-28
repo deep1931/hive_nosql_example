@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "486311583038",
+    "project_id": "stonex-customer",
+    "storage_bucket": "stonex-customer.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:486311583038:android:6375067a68438f88d5206f",
+        "android_client_info": {
+          "package_name": "com.stem.stonex.client"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpBabsuYxmJ5pZoNRe9u6CStfx0u98D0w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

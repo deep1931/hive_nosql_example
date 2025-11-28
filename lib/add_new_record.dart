@@ -2,9 +2,9 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:hive/hive.dart';
-import 'package:hive_example/custom_widgets.dart';
+import 'package:tax/widgets/custom_widgets.dart';
 
-import 'helper.dart';
+import 'helper/helper.dart';
 
 class AddNewRecord extends StatefulWidget {
   var id;
@@ -57,24 +57,28 @@ class _AddNewRecordState extends State<AddNewRecord> {
               textField(
                   title: 'Name',
                   controller: nameController,
-                  onChange: (value) {}),
+                  onChange: (value) {},
+                  onSuffixIconTap: () {}),
               textField(
                   title: 'Mobile Number',
                   controller: mobileController,
                   isNumber: true,
                   maxLen: 10,
-                  onChange: (value) {}),
+                  onChange: (value) {},
+                  onSuffixIconTap: () {}),
               textField(
                   title: 'Email Id',
                   controller: emailController,
                   onChange: (value) {},
-                  maxLen: 100),
+                  maxLen: 100,
+                  onSuffixIconTap: () {}),
               textField(
                   title: 'Address',
                   controller: addressController,
                   onChange: (value) {},
                   maxLen: 100,
-                  maxLines: 3),
+                  maxLines: 3,
+                  onSuffixIconTap: () {}),
               const SizedBox(
                 height: 40,
               ),
